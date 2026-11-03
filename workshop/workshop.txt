@@ -1,0 +1,79 @@
+version=1
+id=
+title=LX HydeCo Underground Split-Screen Fix [B42]
+description=[h1]LX HydeCo Underground Split-Screen Fix[/h1]
+description=Splitscreen / split screen / local couch co-op fix for the HydeCo. Knox Underground! mod in Project Zomboid Build 42 (B42), plus the gamepad access it never had. Player 2 finally gets their own breathing panel.
+description=HydeCo is better prepared for several players than most mods. This does not pretend otherwise - it fixes the one thing that was genuinely broken, and leaves the rest alone.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]Player 2 could not open the breathing panel at all[/b] - There was ONE panel for the whole game.
+description=[*][b]Now every player has their own, in their own half[/b] - One panel per player, kept in a per-player registry instead of that single global, centred inside the viewport of whoever opened it, and showing THAT…
+description=[*][b]Your own gamepad opens it and drives it[/b] - A new entry in your own context menu opens your panel, which is the one menu in Project Zomboid that belongs to the player who asked and takes that player's…
+description=[*][b]Notices land in your half, not on the dividing line[/b] - The notice dialog was centred against the whole window and always created as player 1's dialog, so with a vertical split it fell straight across the seam.
+description=[*][b]What HydeCo already gets right is left alone[/b] - Most of what looks like a hardcoded player is not one, and none of it is touched. The tooltip follows the MOUSE, and in split-screen the mouse is player 1's.
+description=[*][b]Nothing of HydeCo is redistributed[/b] - Its files are read from your installed copy at load time, patched in memory and run from there.
+description=[/list]
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811471690]HydeCo. Knox Underground![/url]
+description=[b]Load it AFTER[/b] HydeCo. Knox Underground!.
+description=[b]Install:[/b] Subscribe, then enable it under Mods in the main menu. In split-screen, enabling it once covers every player.
+description=[b]License:[/b] CC0 1.0 - public domain. Do anything you want with it, no permission needed.
+description=[b]Full details in English, Spanish and Russian:[/b] [url=https://github.com/litoxperaloca/LX_HydeCoSplit]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Arreglo de pantalla dividida (splitscreen, split screen, coop local de sillon) para el mod HydeCo. Knox Underground! en Project Zomboid Build 42 (B42), mas el acceso con mando que nunca tuvo. El jugador 2 por fin tiene su propio panel de respiracion.
+description=HydeCo esta mejor preparado para varios jugadores que la mayoria. Este mod no finge lo contrario: arregla lo unico que estaba realmente roto y no toca el resto.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]El jugador 2 no podia ni abrir el panel de respiracion[/b] - Habia UN SOLO panel para toda la partida.
+description=[*][b]Ahora cada jugador tiene el suyo, en su propia mitad[/b] - Un panel por jugador, en un registro por jugador en vez de aquella global unica, centrado dentro del viewport de quien lo abrio, y mostrando la mascara y el…
+description=[*][b]Tu propio mando lo abre y lo maneja[/b] - Una entrada nueva en tu propio menu contextual abre tu panel, que es el unico menu de Project Zomboid que pertenece al jugador que lo pidio y toma el foco de…
+description=[*][b]Los avisos caen en tu mitad, no sobre la linea divisoria[/b] - El aviso modal se centraba contra la ventana entera y se creaba siempre como dialogo del jugador 1, asi que con division vertical caia justo sobre la union.
+description=[*][b]Lo que HydeCo ya hace bien no se toca[/b] - Casi todo lo que parece un jugador clavado no lo es, y nada de eso se toca. El tooltip sigue al MOUSE, y en pantalla dividida el mouse es del jugador 1.
+description=[*][b]No se redistribuye nada de HydeCo[/b] - Sus archivos se leen de tu copia instalada al cargar, se parchean en memoria y se ejecutan desde ahi.
+description=[/list]
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811471690]HydeCo. Knox Underground![/url]
+description=[b]Cargá este DESPUÉS de[/b] HydeCo. Knox Underground!.
+description=[b]Instalación:[/b] Suscribite y activalo en Mods, en el menú principal. En pantalla dividida, con activarlo una vez alcanza para todos.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público. Hacé lo que quieras, sin pedir permiso.
+description=[b]Detalle completo en inglés, español y ruso:[/b] [url=https://github.com/litoxperaloca/LX_HydeCoSplit]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Исправление разделённого экрана (splitscreen, локальный кооп) для мода HydeCo. Knox Underground! в Project Zomboid Build 42 (B42) и доступ с геймпада, которого у него никогда не было. У второго игрока наконец своя панель дыхания.
+description=HydeCo подготовлен к нескольким игрокам лучше большинства модов. Здесь это не замалчивается: исправлено лишь то, что действительно сломано.
+description=
+description=[h2]Что делает[/h2]
+description=[list]
+description=[*][b]Второй игрок вообще не мог открыть панель дыхания[/b] - Панель была ОДНА на всю игру.
+description=[*][b]Теперь у каждого своя, в своей половине[/b] - По панели на игрока, в реестре по игрокам вместо той единственной глобальной…
+description=[*][b]Ваш геймпад её открывает и ею управляет[/b] - Новый пункт в вашем контекстном меню открывает вашу панель - это единственное меню в…
+description=[*][b]Уведомления появляются в вашей половине, а не на линии раздела[/b] - Модальное уведомление центрировалось относительно всего окна и всегда создавалось…
+description=[*][b]То, что HydeCo уже делает правильно, не трогается[/b] - Почти всё, что выглядит как жёстко заданный игрок, таковым не является.
+description=[*][b]Ничего из HydeCo не распространяется[/b] - Его файлы читаются из вашей копии при загрузке, патчатся в памяти и запускаются оттуда.
+description=[/list]
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811471690]HydeCo. Knox Underground![/url]
+description=[b]Загружать ПОСЛЕ[/b] HydeCo. Knox Underground!.
+description=[b]Установка:[/b] Подпишитесь и включите мод в разделе Моды главного меню. При разделённом экране достаточно одного раза для всех.
+description=[b]Лицензия:[/b] CC0 1.0 - общественное достояние. Делайте что угодно, разрешение не нужно.
+description=[b]Полное описание на английском, испанском и русском:[/b] [url=https://github.com/litoxperaloca/LX_HydeCoSplit]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+description=
+description=[b]More in the LX Splitscreen & Gamepad Mods suite:[/b]
+description=[list]
+description=[*]LX Split-Screen Co-op Fixes [B42]
+description=[*]LX Split Aim — Controller Aim Assist [B42]
+description=[*]LX Split-Screen Quick Build [B42]
+description=[*]LX A-Life Split-Screen Fix [B42]
+description=[*]LX Bandits Split-Screen Fix [B42]
+description=[*]LX Split-Screen Starter Kit [B42]
+description=[*]LX Split-Screen Skills Boost [B42]
+description=[*]LX Theodore Split-Screen Fix [B42]
+description=[*]LX NPC Bases Split-Screen Fix [B42]
+description=[/list]
+tags=Build 42;Multiplayer;Misc
+visibility=public
